@@ -28,7 +28,6 @@ This project applies core data structures — HashMaps, custom Stacks, Trees, an
 
 ## Project Structure
 
-- `src/`
   - `Transaction.java` — Transaction node (linked list element)
   - `TransactionStack.java` — Custom stack (undo/redo, top-expenses heap logic)
   - `CategoryNode.java` — Expense category tree node
