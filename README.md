@@ -1,5 +1,4 @@
 # Personal-Finance-Management-System
-# Personal Finance Management System
 
 A menu-driven, multi-user Personal Finance Management System built in Java for **CSC 210: Data Structures & Algorithms** at Ahmedabad University.
 
@@ -28,13 +27,16 @@ This project applies core data structures — HashMaps, custom Stacks, Trees, an
 | Min-Heap (`PriorityQueue`) | Top-3 largest expenses per user |
 
 ## Project Structure
+
+\`\`\`
 src/
-├── Transaction.java # Transaction node (linked list element)
-├── TransactionStack.java # Custom stack (undo/redo, top-expenses heap logic)
-├── CategoryNode.java # Expense category tree node
-├── User.java # Per-user account data
-├── FinanceManager.java # Core application logic / controller
-└── FinanceSystem.java # Main class, menu-driven CLI
+├── Transaction.java       # Transaction node (linked list element)
+├── TransactionStack.java  # Custom stack (undo/redo, top-expenses heap logic)
+├── CategoryNode.java      # Expense category tree node
+├── User.java              # Per-user account data
+├── FinanceManager.java    # Core application logic / controller
+└── FinanceSystem.java     # Main class, menu-driven CLI
+\`\`\`
 
 ## Running the Project
 
